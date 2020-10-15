@@ -1,3 +1,4 @@
+![](https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1350&q=80)
 The conventions, customs, mindsets, values, guidelines, considerations, and images regulate human direct examples. 
 
 The people group not simply uphold them just as structure their lead in like way. They are the people from the overall population because of the shows and customs, which are passed down from age to age through the technique of socialization. Because of the average example of culture, we can fathom the conduct lead of individuals in their social relations. Social musings emerge out of shared public activity, which frames the component of culture. 
